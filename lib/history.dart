@@ -1,5 +1,3 @@
-// history.dart
-// History page: shows the saved calculations (newest first).
 
 import 'package:flutter/material.dart';
 
@@ -20,7 +18,6 @@ class HistoryPage extends StatelessWidget {
         ),
         centerTitle: true,
         backgroundColor: kBackground,
-        // Back button returns to the main page
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: kNavy),
           onPressed: () => Navigator.pop(context),
@@ -70,7 +67,6 @@ class HistoryPage extends StatelessWidget {
                           ],
                         ),
                       ),
-                      // Runtime in a yellow box on the right
                       Container(
                         padding: const EdgeInsets.symmetric(
                           horizontal: 12,
